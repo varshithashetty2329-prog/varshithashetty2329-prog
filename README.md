@@ -9,7 +9,7 @@ Student developer | Building practical web projects
 - [Flood Pulse AI](https://github.com/varshithashetty2329-prog/nova-squad): flood prediction and alerts
 - [AI Exam Question Bank](https://github.com/varshithashetty2329-prog/AI-Exam-Question-Bank-System): exam question bank system
 - [SmartDrive AI](https://github.com/varshithashetty2329-prog/smartdrive-ai)
-- - [Underground Utility Project](https://github.com/varshithashetty2329-prog/underground-utility-project.): TypeScript project
+- [Underground Utility Project](https://github.com/varshithashetty2329-prog/underground-utility-project.): TypeScript project
 - [SmartDrive AI](https://github.com/varshithashetty2329-prog/smartdrive-ai): JavaScript project
 - [TechHunt Bodyverse](https://github.com/varshithashetty2329-prog/techhunt-bodyverse): TypeScript project
 - [Results FastAPI](https://github.com/varshithashetty2329-prog/resultsfastAPI): results project using FastAPI
