@@ -8,7 +8,7 @@ Student developer | Building practical web projects
 - [FraudShield](https://github.com/varshithashetty2329-prog/FraudShield-AIDRIFT-HACK): fraud prevention for first-time digital users
 - [Flood Pulse AI](https://github.com/varshithashetty2329-prog/nova-squad): flood prediction and alerts
 - [AI Exam Question Bank](https://github.com/varshithashetty2329-prog/AI-Exam-Question-Bank-System): exam question bank system
-
+- [SmartDrive AI](https://github.com/varshithashetty2329-prog/smartdrive-ai)
 ## 💻 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -17,6 +17,10 @@ Student developer | Building practical web projects
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 <!--
 **varshithashetty2329-prog/varshithashetty2329-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
