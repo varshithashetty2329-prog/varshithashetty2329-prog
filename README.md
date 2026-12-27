@@ -34,10 +34,11 @@ Student developer | Building practical web projects
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=varshithashetty2329-prog&theme=dark&show_icons=true)
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=varshithashetty2329-prog&theme=dark&hide_border=false&show_icons=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=varshithashetty2329-prog&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com/?user=varshithashetty2329-prog&theme=dark&hide_border=false)
 
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=varshithashetty2329-prog&theme=dark&hide_border=false&layout=compact)
 
 <!--
 **varshithashetty2329-prog/varshithashetty2329-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
