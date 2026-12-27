@@ -38,8 +38,6 @@ Student developer | Building practical web projects
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=varshithashetty2329-prog&theme=dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varshithashetty2329-prog&theme=dark&layout=compact)
-
 
 <!--
 **varshithashetty2329-prog/varshithashetty2329-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
