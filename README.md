@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi, I'm Varshitha 👋
+
+Student developer | Building practical web projects
+
+## 🚀 My Projects
+
+- [Hostel/PG Management](https://github.com/varshithashetty2329-prog/hostel-management): rooms, fees, complaints, visitors and attendance
+- [FraudShield](https://github.com/varshithashetty2329-prog/FraudShield-AIDRIFT-HACK): fraud prevention for first-time digital users
+- [Flood Pulse AI](https://github.com/varshithashetty2329-prog/nova-squad): flood prediction and alerts
+- [AI Exam Question Bank](https://github.com/varshithashetty2329-prog/AI-Exam-Question-Bank-System): exam question bank system
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 <!--
 **varshithashetty2329-prog/varshithashetty2329-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
